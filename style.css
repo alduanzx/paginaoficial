@@ -60,35 +60,24 @@ header {
 
 
 /* MENU DO SITE */
-.menu {
-    list-style: none;
-    padding: 8px;
-    margin: 10px;
-    width: 150px;
-    background-color: #1e1e2f;
-    border-radius: 12px;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: #333333;
+  display: flex;
 }
 
-.menu li {
-    margin: 5px 0;
+ul li a {
+  display: block;
+  color: white;
+  padding: 14px 16px;
+  text-decoration: none;
 }
 
-.menu li a {
-    display: block;
-    padding: 9px 10px;
-    color: rgb(59, 59, 59);
-    text-decoration: none;
-    font-family: Arial, sans-serif;
-    font-size: 13px;
-    border-radius: 8px;
-    transition: 0.3s;
-}
-
-.menu li a:hover {
-    background-color: #000000;
-    padding-left: 16px;
-    color: white;
+ul li a:hover {
+  background-color: #111111;
 }
 
 /* BANNER */
